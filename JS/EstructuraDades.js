@@ -74,4 +74,25 @@ function Ej5() {
 
 Ej5()
 
+console.log("Ejercicio 6")
+
+function Ej6() {
+    let palabras = ["calabaza", "alambra", "casa", "ciudad", "vecino"]
+    let nueva = []
+
+    for (let i = 0; i < palabras.length; i++) {
+
+        let cantidad = palabras[i].split("a").length - 1
+
+        if (cantidad > 1) {
+            nueva.push(palabras[i])
+        }
+
+    }
+
+    console.log(nueva)
+}
+
+Ej6()
+
 
