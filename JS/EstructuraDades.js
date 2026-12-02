@@ -95,4 +95,37 @@ function Ej6() {
 
 Ej6()
 
+// Ejercicio 7 - No me deja
+
+function Ej8(palabra) {
+    let aPalabra = []
+
+    for (let i = 0; i < palabra.length; i++) {
+        aPalabra.push(palabra[i])
+
+    }
+
+    console.log("Array de la palabra: " + aPalabra)
+
+    let pal = true
+
+    for (let i = 0; i < aPalabra.length; i++) {
+        let caracter = aPalabra.pop()
+
+        if (caracter !== palabra[i]) {
+            pal = false
+        }
+    }
+
+    if (pal) {
+        console.log("Es palindrom")
+    } else {
+        console.log("No es palindrom")
+    }
+
+
+
+}
+
+Ej8("radar")
 
