@@ -36,5 +36,42 @@ function Ej2(aNumeros) {
 
 Ej2(aNumeros)
 
+console.log("Ejercicio 3")
+
+function Ej3() {
+    let array1 = [1, 2, 3, 4]
+    let array2 = [3, 4, 5, 6]
+    let resultado = []
+
+    for (let i = 0; i < array1.length; i++) {
+        resultado.push(array1[i])
+    }
+
+    for (let i = 0; i < array2.length; i++) {
+        if (!resultado.includes(array2[i])) {
+            resultado.push(array2[i])
+        }
+    }
+
+    console.log(resultado)
+}
+
+Ej3()
+
+// No entiendo el ejercicio 4, ya prohibe duplicados
+
+console.log("Ejercicio 5")
+
+function Ej5() {
+    let numeros = [1, 3, 6]
+
+    let nuevo = numeros.map(function (numero) {
+        return numero ** 3
+    })
+
+    console.log(nuevo)
+}
+
+Ej5()
 
 
