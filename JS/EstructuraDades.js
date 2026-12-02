@@ -97,6 +97,8 @@ Ej6()
 
 // Ejercicio 7 - No me deja
 
+console.log("Ejercicio 8")
+
 function Ej8(palabra) {
     let aPalabra = []
 
@@ -128,4 +130,77 @@ function Ej8(palabra) {
 }
 
 Ej8("radar")
+
+console.log("Ejercicio 9")
+
+class Peliculas {
+    constructor(titulo, descripcion, fecha, actores) {
+        this.titulo = titulo
+        this.descripcion = descripcion
+        this.fecha = fecha
+        this.actores = actores
+    }
+}
+
+let pelicula = new Peliculas("La bella y la bestia", "Tope de bonica", 1999, ["Paige O'Hara", "Robby Benson", "Angela Lansbury"])
+
+console.log("Pelicula con new class: ")
+console.log("Titulo: " + pelicula.titulo)
+console.log("Descripcion: " + pelicula.descripcion)
+console.log("Fecha: " + pelicula.fecha)
+
+let pelicula2 = {titulo: "Olvidate de mi", descripcion: "A llorar basto", fecha: 2004, actores: ["Jim Carrey", "Kate Winslet", "Kirsten Dunst"]}
+console.log("Pelicula declarandolo literalmente: ")
+console.log("Titulo: " + pelicula2.titulo)
+console.log("Descripcion: " + pelicula2.descripcion)
+console.log("Fecha: " + pelicula2.fecha)
+
+console.log("Ejercicio 10")
+
+function Ej10(peli1, peli2) {
+    let cola = []
+
+    cola.push(peli1)
+    cola.push(peli2)
+
+    let masAntigua = cola.shift()
+
+    while (cola.length > 0) {
+        let actual = cola.shift()
+
+        if (actual.fecha < masAntigua.fecha) {
+            masAntigua = actual
+        }
+    }
+    console.log("Pelicula mas antigua: ")
+    console.log("Titulo: " + masAntigua.titulo)
+    console.log("Descripcion: " + masAntigua.descripcion)
+    console.log("Fecha: " + masAntigua.fecha)
+
+}
+
+Ej10(pelicula, pelicula2)
+
+console.log("Ejercicio 11")
+
+function Ej11(peli1, peli2) {
+    let cola = []
+
+    cola.push(peli1)
+    cola.push(peli2)
+
+    while (cola.length > 0) {
+        let actual = cola.shift()
+
+        console.log("Pelicula: " + actual.titulo)
+        console.log("Actores:")
+
+        for (let i = 0; i < actual.actores.length; i++) {
+            console.log("  - " + actual.actores[i])
+        }
+    }
+}
+
+Ej11(pelicula, pelicula2)
+
 
